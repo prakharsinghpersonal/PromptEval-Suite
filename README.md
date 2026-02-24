@@ -1,0 +1,1 @@
+# PromptEval-Suite\n\n**PromptEval: Automated Evaluation Suite - Interactive evaluation dashboard using Streamlit to execute prompt experiments.**\n\n## Tech Stack\n- Python\n- LangChain\n- Streamlit\n- MS Excel\n
